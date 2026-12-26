@@ -1,0 +1,14 @@
+interface:
+  display_name: Engenharia de Agentes
+  short_description: Projete, implemente e avalie agentes de IA confiáveis
+  default_prompt: Use $agent-engineering para avaliar se a tarefa exige autonomia,
+    comparar arquiteturas e definir como testar o resultado.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
